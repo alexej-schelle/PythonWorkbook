@@ -78,26 +78,3 @@ Das Repository dient als Übungssammlung und ist in **thematische Abschnitte bzw
 * Einfache objektorientierte Ansätze
 
 ---
-
-## 🧾 Aufbau im Repository
-
-Typischerweise besteht das Repository aus:
-
-* 📄 **Mehreren Python-Dateien (.py)** → einzelne Übungen
-* 📘 **README.md** → Beschreibung und Nutzung
-* 📁 **Unterordnern** → thematisch sortierte Aufgaben
-* ✅ **Lösungen oder Beispielcodes**
-
----
-
-## 🎯 Fazit
-
-Das Python Workbook ist im Kern eine **systematische Sammlung von Übungsaufgaben**, die folgende Struktur hat:
-
-👉 Grundlagen → Kontrolle → Schleifen → Daten → Funktionen → Anwendungen
-
-Damit deckt es die wichtigsten Inhalte ab, die man für den Einstieg in Python benötigt.
-
----
-
-Wenn du willst, kann ich dir auch **alle konkreten Dateinamen / Aufgaben aus dem Repo exakt auflisten** (also wirklich jede einzelne Übung im Detail).
